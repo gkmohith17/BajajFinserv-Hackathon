@@ -65,7 +65,7 @@ public class StartupComponent implements CommandLineRunner {
 
     private String getSqlSolution() {
         // Get the registration number to determine which question to solve
-        String regNo = "REG12347"; // Replace with your actual registration number
+        String regNo = "22BAI1085"; 
         
         // Extract last two digits
         String lastTwoDigits = regNo.substring(regNo.length() - 2);
